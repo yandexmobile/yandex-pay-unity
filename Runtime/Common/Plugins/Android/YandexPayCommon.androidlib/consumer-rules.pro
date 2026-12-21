@@ -1,0 +1,1 @@
+-keep class com.yandex.pay.unity.YandexPayBridge { public static *; }

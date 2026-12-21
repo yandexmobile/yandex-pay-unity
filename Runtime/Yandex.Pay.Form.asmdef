@@ -1,0 +1,5 @@
+{
+  "name": "Yandex.Pay.Form",
+  "rootNamespace": "Yandex.Pay.Form",
+  "references": ["Yandex.Pay.Common"]
+}

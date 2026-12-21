@@ -1,0 +1,10 @@
+{
+  "name": "com.yandex.pay.form",
+  "version": "3.14.3",
+  "displayName": "Yandex Pay Form",
+  "description": "Yandex Pay payment form for Android games.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.modules.androidjni": "1.0.0"
+  }
+}

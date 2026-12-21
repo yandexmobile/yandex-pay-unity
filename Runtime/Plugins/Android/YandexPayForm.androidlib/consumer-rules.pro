@@ -1,0 +1,4 @@
+-keep class com.yandex.pay.unity.payform.PayFormBridge { public static *; }
+-keep interface com.yandex.pay.unity.payform.PayFormBridge$Listener { *; }
+-keep interface com.yandex.pay.unity.payform.PayFormBridge$RecoveryListener { *; }
+-keep interface com.yandex.pay.unity.payform.PayFormBridge$DeliveryListener { *; }

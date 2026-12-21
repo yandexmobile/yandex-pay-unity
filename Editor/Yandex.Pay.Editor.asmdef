@@ -1,0 +1,5 @@
+{
+  "name": "Yandex.Pay.Editor",
+  "rootNamespace": "Yandex.Pay",
+  "includePlatforms": ["Editor"]
+}
